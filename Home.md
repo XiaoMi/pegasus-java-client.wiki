@@ -1,3 +1,3 @@
 Welcome to the pegasus-java-client wiki!
 
-Release Notes: 
+Release Notes: https://github.com/XiaoMi/pegasus-java-client/wiki/Release-Notes
